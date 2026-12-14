@@ -1,0 +1,19 @@
+backend/.env
+backend/.venv/
+backend/__pycache__/
+**/__pycache__/
+*.pyc
+.pytest_cache/
+frontend/node_modules/
+frontend/dist/
+.env
+*.log
+.DS_Store
+
+
+# Kept out of the GitHub repository
+benchmark_data/
+paper/
+presentation/
+.claude/
+~$*
